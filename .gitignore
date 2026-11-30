@@ -14,7 +14,8 @@ env/
 .DS_Store
 Thumbs.db
 
-# Local runtime data
+# Local runtime data / credentials
+product-list-search.txt
 products/
 logs/
 database/
